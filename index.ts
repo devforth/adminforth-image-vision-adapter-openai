@@ -66,7 +66,8 @@ export default class ImageVisionAdapterOpenAI implements ImageVisionAdapter {
             role: "user",
             content: content,
           }
-        ]
+        ],
+        ...this.options.extraParams
       }));
     
     const resp = await fetch("https://api.openai.com/v1/responses", {
@@ -79,7 +80,8 @@ export default class ImageVisionAdapterOpenAI implements ImageVisionAdapter {
             role: "user",
             content: content,
           }
-        ]
+        ],
+        ...this.options.extraParams
       })
     });
     const data = await resp.json();

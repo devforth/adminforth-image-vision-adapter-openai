@@ -14,7 +14,7 @@ export interface AdapterOptions {
 
   /**
    * Extra parameters to be passed to the OpenAI API with every generation request.
-   * Check here for params https://platform.openai.com/docs/api-reference/images
+   * Check here for params https://platform.openai.com/docs/api-reference/responses/create
    */
   extraParams?: {
     [key: string]: any;
